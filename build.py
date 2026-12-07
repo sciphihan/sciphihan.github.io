@@ -20,7 +20,7 @@ NAV_KEYS = ["home", "call", "programme", "faq", "team", "imprint"]
 
 L = {
  "en": dict(
-  prefix="", other="de", other_label="Deutsch", html_lang="en",
+  bldg="Building 1150", prefix="", other="de", other_label="Deutsch", html_lang="en",
   nav={"home": "Home", "call": "Call for Abstracts", "programme": "Programme", "faq": "Q&A",
        "team": "Team", "imprint": "Contact / Imprint"},
   titles={"home": "Home", "call": "Call for Abstracts", "programme": "Programme",
@@ -29,7 +29,7 @@ L = {
   desc="Sci|Phi|Han Student Conference on science and philosophy, Leibniz University Hannover.",
   logo_alt="Institute of Philosophy, Leibniz University Hannover",
   inst="Institute of Philosophy", imprint="Contact / Imprint", privacy="Privacy Policy",
-  emblem="Sci|Phi|Han emblem", conf="Conference", date="Hannover, 25.|26.07.2025",
+  emblem="Sci|Phi|Han emblem", conf="Conference", date="Hannover, 25.|26.07.2027",
   cta="Call for Abstracts", loc="Location", city="Hannover, Germany",
   uni="Gottfried Wilhelm Leibniz University", dept="Institute of Philosophy",
   tagline="Science and Philosophy – Shared History, Diverging Paths?",
@@ -38,7 +38,7 @@ L = {
   programme="The programme will be announced soon. Check back here for the schedule.",
   team_h="The SciPhiHan Team"),
  "de": dict(
-  prefix="de/", other="en", other_label="English", html_lang="de",
+  bldg="Gebäude 1150", prefix="de/", other="en", other_label="English", html_lang="de",
   nav={"home": "Start", "call": "Call for Abstracts", "programme": "Programm", "faq": "Q&A",
        "team": "Team", "imprint": "Kontakt / Impressum"},
   titles={"home": "Start", "call": "Call for Abstracts", "programme": "Programm",
@@ -47,7 +47,7 @@ L = {
   desc="Sci|Phi|Han Studierendenkonferenz zu Wissenschaft und Philosophie, Leibniz Universität Hannover.",
   logo_alt="Institut für Philosophie, Leibniz Universität Hannover",
   inst="Institut für Philosophie", imprint="Kontakt / Impressum", privacy="Datenschutzerklärung",
-  emblem="Sci|Phi|Han-Emblem", conf="Konferenz", date="Hannover, 25.|26.07.2025",
+  emblem="Sci|Phi|Han-Emblem", conf="Konferenz", date="Hannover, 25.|26.07.2027",
   cta="Call for Abstracts", loc="Veranstaltungsort", city="Hannover, Deutschland",
   uni="Gottfried Wilhelm Leibniz Universität",  dept="Institut für Philosophie",
   tagline="Wissenschaft und Philosophie – gemeinsame Geschichte, getrennte Wege?",
@@ -80,7 +80,7 @@ def layout(lang, key, title, body):
 <main>{body}</main>
 <footer class="site"><div class="wrap">
 <img src="{up}assets/img/Logo_IPhil.png" alt="{html.escape(t['logo_alt'])}" height="48">
-<p>{t['inst']} · Lange Laube 6 · 30159 Hannover · <a href="mailto:team@sciphihan.de">team@sciphihan.de</a><br>
+<p>{t['inst']} · Im Moore 23 · 30167 Hannover ({t['bldg']}) · <a href="mailto:team@sciphihan.de">team@sciphihan.de</a><br>
 <a href="{FILES['imprint']}">{t['imprint']}</a> · <a href="{FILES['privacy']}">{t['privacy']}</a></p>
 </div></footer></body></html>"""
 
@@ -103,7 +103,7 @@ def bodies(lang):
 </div></section>
 <section class="band" style="background-image:linear-gradient(rgba(249,250,254,.88),rgba(249,250,254,.88)),url({up}assets/img/home-location-bg_1.jpg)">
 <div class="wrap"><h2>{t['loc']}</h2><hr>
-<p><strong>{t['city']}</strong><br>{t['uni']}<br>{t['dept']}<br>Lange Laube 6</p></div></section>
+<p><strong>{t['city']}</strong><br>{t['uni']}<br>Im Moore 23<br>30167 Hannover ({t['bldg']})</p></div></section>
 <section class="wrap prose"><h2>{t['tagline']}</h2>
 <p>{t['intro']}</p>
 <p><a href="{FILES['call']}">{t['more']}</a></p></section>"""
