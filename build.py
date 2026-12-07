@@ -5,8 +5,8 @@ import pathlib, html
 
 ROOT = pathlib.Path(__file__).parent
 # Where reviewers send feedback. Swap for the GitHub Issues URL once the repo exists,
-# e.g. https://github.com/<user>/<repo>/issues/new
-FEEDBACK_URL = "mailto:team@sciphihan.de?subject=Website%20feedback"
+# (GitHub Issues; needs a GitHub account. Email alternative: mailto:team@sciphihan.de)
+FEEDBACK_URL = "https://github.com/sciphihan/sciphihan.github.io/issues/new"
 
 NAV = [("index.html", "Home"), ("call-for-abstracts.html", "Call for Abstracts"),
        ("programme.html", "Programme"), ("faq.html", "Q&A"), ("team.html", "Team"),
