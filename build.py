@@ -103,7 +103,7 @@ def bodies(lang):
 </div></section>
 <section class="band" style="background-image:linear-gradient(rgba(249,250,254,.88),rgba(249,250,254,.88)),url({up}assets/img/home-location-bg_1.jpg)">
 <div class="wrap"><h2>{t['loc']}</h2><hr>
-<p><strong>{t['city']}</strong><br>{t['uni']}<br>Im Moore 23<br>30167 Hannover ({t['bldg']})</p></div></section>
+<p><strong>{t['city']}</strong><br>{t['uni']}<br>{t['dept']}<br>Im Moore 23<br>30167 Hannover ({t['bldg']})</p></div></section>
 <section class="wrap prose"><h2>{t['tagline']}</h2>
 <p>{t['intro']}</p>
 <p><a href="{FILES['call']}">{t['more']}</a></p></section>"""
