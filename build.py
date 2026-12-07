@@ -79,7 +79,7 @@ def layout(lang, key, title, body):
 <nav>{nav}<a class="lang" href="{other_href}" lang="{t['other']}" hreflang="{t['other']}">{t["other_label"]}</a></nav></div></header>
 <main>{body}</main>
 <footer class="site"><div class="wrap">
-<img src="{up}assets/img/Logo_IPhil.png" alt="{html.escape(t['logo_alt'])}" height="48">
+<img src="{up}assets/img/Logo_IPhil-128.png" alt="{html.escape(t['logo_alt'])}" width="64" height="64">
 <p>{t['inst']} · Im Moore 23 · 30167 Hannover ({t['bldg']}) · <a href="mailto:team@sciphihan.de">team@sciphihan.de</a><br>
 <a href="{FILES['imprint']}">{t['imprint']}</a> · <a href="{FILES['privacy']}">{t['privacy']}</a></p>
 </div></footer></body></html>"""
