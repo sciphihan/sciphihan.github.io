@@ -30,3 +30,4 @@ nav a:hover,nav a[aria-current]{border-color:var(--blue)}
 footer.site{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:14px}
 footer.site .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
 footer.site p{margin:0}
+nav a.lang{border:1px solid var(--line);border-radius:6px;padding:2px 10px;font-size:14px}
