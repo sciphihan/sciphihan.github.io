@@ -1,0 +1,32 @@
+:root{--bg:#f9fafe;--fg:#1c2340;--muted:#5a6384;--blue:#2a6fb8;--navy:#1f3a8f;--line:#dde3f3}
+@media (prefers-color-scheme:dark){:root{--bg:#10142a;--fg:#e8ecff;--muted:#a3acd1;--blue:#6aa6f0;--navy:#9db4ff;--line:#2a3158}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--blue)}img{max-width:100%;height:auto}
+.wrap{max-width:960px;margin:0 auto;padding:0 16px}
+.draft{background:var(--navy);color:#fff;text-align:center;font-size:14px;padding:6px 16px}
+.draft a{color:#fff}
+header.site{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
+header.site .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;text-decoration:none;color:var(--navy)}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px;margin-left:auto}
+nav a{text-decoration:none;color:var(--fg);font-size:15px;padding:4px 0;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{border-color:var(--blue)}
+.hero{text-align:center;padding:48px 0 32px}
+.emblem{width:min(520px,100%)}
+.hero h1{margin:0;font-size:clamp(40px,9vw,80px);line-height:1.1}
+.hero h1 small{display:block;font-size:.4em;font-weight:400;color:var(--muted)}
+.grad{background:linear-gradient(90deg,var(--blue),var(--navy));-webkit-background-clip:text;background-clip:text;color:transparent}
+.date{font-size:clamp(20px,4vw,30px);color:var(--navy)}
+.btn{display:inline-block;background:linear-gradient(90deg,var(--blue),var(--navy));color:#fff;padding:12px 28px;border-radius:999px;text-decoration:none;font-weight:600}
+.band{background-size:cover;background-position:center;padding:40px 0;border-block:1px solid var(--line)}
+@media (prefers-color-scheme:dark){.band{background-image:none!important}}
+.prose{padding-top:32px;padding-bottom:48px;max-width:760px}
+.prose h1{font-size:2rem;line-height:1.25;color:var(--navy)}
+.prose h2{margin-top:2em;color:var(--navy)}.prose h3{margin-top:1.6em}
+.team{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:20px}
+.team figure{margin:0}.team img{border-radius:10px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.team figcaption{text-align:center;margin-top:6px;font-weight:600}
+footer.site{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:14px}
+footer.site .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+footer.site p{margin:0}
